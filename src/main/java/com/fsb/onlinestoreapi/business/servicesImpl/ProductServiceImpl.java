@@ -7,10 +7,10 @@ import org.springframework.data.domain.Sort;
 import org.springframework.data.domain.Sort.Direction;
 import org.springframework.stereotype.Service;
 
-import com.fsb.onlinestoreapi.business.exceptions.DuplicateCodeException;
 import com.fsb.onlinestoreapi.business.services.ProductService;
 import com.fsb.onlinestoreapi.dao.entities.Product;
 import com.fsb.onlinestoreapi.dao.repositories.ProductRepository;
+import com.fsb.onlinestoreapi.exceptions.DuplicateCodeException;
 
 import jakarta.persistence.EntityNotFoundException;
 @Service

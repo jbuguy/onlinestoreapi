@@ -2,8 +2,8 @@ package com.fsb.onlinestoreapi.business.services;
 
 import java.util.List;
 
-import com.fsb.onlinestoreapi.business.exceptions.DuplicateCodeException;
 import com.fsb.onlinestoreapi.dao.entities.Product;
+import com.fsb.onlinestoreapi.exceptions.DuplicateCodeException;
 
 public interface ProductService {
     List<Product> getAllProducts();

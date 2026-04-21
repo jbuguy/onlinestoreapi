@@ -1,4 +1,4 @@
-package com.fsb.onlinestoreapi.business.exceptions;
+package com.fsb.onlinestoreapi.exceptions;
 
 
 import java.time.Instant;
@@ -20,7 +20,7 @@ public class ExceptionHandlerController {
     public ResponseEntity<ErrorResponse> handleDuplicateContactException(DuplicateCodeException e, WebRequest request){
         final ErrorResponse errorResponse = ErrorResponse.builder()
         .timestamp(Instant.now())
-        .error("Duplicated email Contact")
+        .error("code already exists in the database")
         .status(HttpStatus.BAD_REQUEST.value())
         .message(e.getMessage())
         .path(request.getDescription(false))

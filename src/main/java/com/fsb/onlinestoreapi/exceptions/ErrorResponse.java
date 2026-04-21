@@ -1,4 +1,4 @@
-package com.fsb.onlinestoreapi.business.exceptions;
+package com.fsb.onlinestoreapi.exceptions;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

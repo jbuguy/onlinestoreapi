@@ -1,4 +1,4 @@
-package com.fsb.onlinestoreapi.business.exceptions;
+package com.fsb.onlinestoreapi.exceptions;
 
 public class DuplicateCodeException  extends Exception{
 
